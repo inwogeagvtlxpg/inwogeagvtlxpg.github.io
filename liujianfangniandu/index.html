@@ -1,0 +1,1108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>六间房年度盛典_直播主播评选_年度盛典盛况回顾</title>
+<meta name="description" content="六间房年度盛典官方专题，汇聚年度主播评选、现场盛况回顾、盛典奖项解析与精彩看点，呈现六间房年度盛典完整精彩内容。">
+<meta name="keywords" content="六间房年度盛典,年度主播评选,盛典盛况回顾,直播盛典">
+<link rel="canonical" href="https://example.com/liujianfang-annual-gala">
+<meta property="og:title" content="六间房年度盛典_直播主播评选_年度盛典盛况回顾">
+<meta property="og:description" content="六间房年度盛典官方专题，汇聚年度主播评选、现场盛况回顾与盛典奖项解析。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5a3fd6;
+  --brand-2:#8b5cf6;
+  --accent:#ff9f43;
+  --accent-2:#ffd166;
+  --ink:#1c1b2e;
+  --ink-2:#3c3a55;
+  --muted:#6c6a84;
+  --line:#e6e4f2;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(60,50,120,.10);
+  --shadow-lg:0 16px 44px rgba(60,50,120,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.24rem;font-weight:800;letter-spacing:.02em;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .85rem;border-radius:999px;
+  color:var(--ink-2);font-weight:600;font-size:.94rem;transition:.22s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#efeaff;color:var(--brand);text-decoration:none;outline:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:13rem;padding:.5rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.9rem;
+  transition:.22s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(90,63,214,.16);width:15rem}
+.search-hint{
+  position:absolute;top:calc(100% + 8px);left:0;right:0;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  box-shadow:var(--shadow);padding:.6rem .9rem;font-size:.85rem;color:var(--muted);
+  display:none;z-index:20;
+}
+.search-hint.show{display:block}
+.search-hint strong{color:var(--brand)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 12% -10%,rgba(139,92,246,.35),transparent 60%),
+             radial-gradient(900px 420px at 92% 10%,rgba(255,159,67,.28),transparent 62%),
+             linear-gradient(160deg,#241a52 0%,#3b2a86 48%,#5a3fd6 100%);
+  color:#fff;padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.55;pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .9rem;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.04em;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.05rem);line-height:1.22;margin:1rem 0 .9rem;font-weight:800}
+.hero h1 span{color:var(--accent-2)}
+.hero p.lead{font-size:1.03rem;color:#e6e0ff;margin:0 0 1.6rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border:none;border-radius:999px;padding:.72rem 1.6rem;
+  font-weight:700;font-size:.95rem;transition:.22s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#ffb703);color:#2a1a00}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,159,67,.38);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{font-size:.85rem;color:#cfc6ff}
+.hero-stats b{display:block;font-size:1.45rem;color:#fff;font-weight:800;line-height:1.3}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.83rem;color:#ded7ff;margin-top:.75rem}
+
+/* ---------- Ticker ---------- */
+.ticker{background:#2b1f6b;color:#d9d2ff;font-size:.86rem;padding:.55rem 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.ticker-inner{display:flex;gap:2.5rem;animation:slide 26s linear infinite;white-space:nowrap}
+.ticker span b{color:var(--accent-2)}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- Sections ---------- */
+section{padding:3.6rem 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head h2{
+  font-size:clamp(1.42rem,3vw,2rem);margin:0 0 .6rem;font-weight:800;letter-spacing:.01em;
+  position:relative;padding-left:.85rem;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.sec-head p{color:var(--muted);margin:0;font-size:.98rem}
+
+/* ---------- 概览 ---------- */
+.intro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.intro-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:.25s;
+}
+.intro-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#cfc4ff}
+.intro-card h3{margin:.2rem 0 .55rem;font-size:1.08rem}
+.intro-card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.intro-ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#efeaff,#ffe9cc);font-size:1.25rem;margin-bottom:.6rem;
+}
+
+/* ---------- 时间轴 ---------- */
+#agenda{background:linear-gradient(180deg,#f2f0ff,#f7f6fd)}
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px dashed #d6cff7}
+.timeline li{position:relative;padding:0 0 1.7rem .6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-2.28rem;top:.42rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(90,63,214,.12);
+}
+.timeline time{display:inline-block;font-weight:800;color:var(--brand);font-size:.92rem;letter-spacing:.03em}
+.timeline h3{margin:.15rem 0 .35rem;font-size:1.05rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* ---------- 候选主播 ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.87rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.grid-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.host-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.26s;display:flex;flex-direction:column;
+}
+.host-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.host-card .thumb{position:relative;overflow:hidden;aspect-ratio:1/1}
+.host-card .thumb img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.host-card:hover .thumb img{transform:scale(1.07)}
+.rank{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(28,27,46,.78);color:#ffd166;
+  font-size:.78rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.host-body{padding:1rem;flex:1;display:flex;flex-direction:column;gap:.35rem}
+.host-body h3{margin:0;font-size:1.02rem}
+.host-body .tag{font-size:.78rem;color:var(--brand);font-weight:700}
+.host-body p{margin:0;font-size:.86rem;color:var(--muted);flex:1}
+.card-actions{display:flex;gap:.5rem;margin-top:.7rem}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.42rem .3rem;
+  font-size:.83rem;font-weight:700;color:var(--ink-2);transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:#f4f1ff}
+.mini-btn.liked{background:#ffe9cc;border-color:var(--accent);color:#a35b00}
+.mini-btn.saved{background:#efeaff;border-color:var(--brand);color:var(--brand)}
+
+/* ---------- 盛况回顾 ---------- */
+#gala{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
+.gal-item{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);cursor:pointer}
+.gal-item:nth-child(1){grid-column:span 3;grid-row:span 2}
+.gal-item:nth-child(2){grid-column:span 3;grid-row:span 1}
+.gal-item:nth-child(3){grid-column:span 1;grid-row:span 1}
+.gal-item:nth-child(4){grid-column:span 2;grid-row:span 1}
+.gal-item img{width:100%;height:100%;object-fit:cover;transition:.55s;min-height:150px}
+.gal-item:hover img{transform:scale(1.06)}
+.gal-item figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.1rem .9rem .7rem;
+  background:linear-gradient(180deg,transparent,rgba(20,16,50,.88));
+  color:#fff;font-size:.87rem;font-weight:600;
+}
+
+/* ---------- 奖项 ---------- */
+#awards{background:linear-gradient(180deg,#f7f6fd,#efeaff)}
+.award-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.award{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.5rem 1.4rem;position:relative;overflow:hidden;transition:.25s;
+}
+.award::before{
+  content:"";position:absolute;top:0;left:0;width:100%;height:4px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+  transform:scaleX(0);transform-origin:left;transition:.35s;
+}
+.award:hover::before{transform:scaleX(1)}
+.award:hover{box-shadow:var(--shadow-lg);transform:translateY(-4px)}
+.award h3{margin:0 0 .5rem;font-size:1.07rem;color:var(--ink)}
+.award p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.award .num{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.08em}
+
+/* ---------- 热点 / 资讯 ---------- */
+.news-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:1.4rem}
+.news-main{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);
+}
+.news-main img{aspect-ratio:16/9;object-fit:cover}
+.news-main .pad{padding:1.4rem}
+.news-main h3{margin:.1rem 0 .6rem;font-size:1.24rem}
+.news-main p{color:var(--ink-2);font-size:.95rem;margin:0 0 .9rem}
+.news-list{display:flex;flex-direction:column;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  display:flex;gap:.9rem;transition:.22s;box-shadow:var(--shadow);
+}
+.news-item:hover{border-color:#cfc4ff;transform:translateX(4px)}
+.news-item .dot{
+  flex:0 0 auto;width:10px;height:10px;border-radius:50%;margin-top:.55rem;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.news-item h4{margin:0 0 .2rem;font-size:.97rem}
+.news-item time{font-size:.78rem;color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+#faq{background:#fff;border-top:1px solid var(--line)}
+.faq-list{max-width:56rem;margin:0 auto;display:flex;flex-direction:column;gap:.75rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fbfaff}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.99rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{font-size:1.2rem;color:var(--brand);transition:.25s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{padding-bottom:1.05rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- CTA / 投稿 ---------- */
+.cta{
+  background:linear-gradient(135deg,#3b2a86,#6d4ee0 60%,#ff9f43);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.4rem,3vw,1.95rem)}
+.cta p{margin:0 auto 1.5rem;max-width:38rem;color:#ece7ff;font-size:.97rem}
+.cta .btn-primary{margin-right:.6rem}
+
+/* ---------- Footer ---------- */
+footer{background:#1d1738;color:#c9c2e8;padding:2.8rem 0 1.6rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer p{font-size:.88rem;color:#a9a1cc;margin:0 0 .6rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.45rem}
+footer a{color:#c9c2e8;font-size:.88rem}
+footer a:hover{color:#ffd166}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8f87b5;
+}
+
+/* ---------- Toast & Back-to-top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c1b2e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#4a33b8;transform:translateY(-3px)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{max-width:520px}
+  .grid-cards{grid-template-columns:repeat(3,1fr)}
+  .intro-grid,.award-grid{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(4,1fr)}
+  .gal-item:nth-child(1){grid-column:span 4;grid-row:span 1}
+  .gal-item:nth-child(2){grid-column:span 4}
+  .gal-item:nth-child(3){grid-column:span 2}
+  .gal-item:nth-child(4){grid-column:span 2}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 5vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .search-box{display:none}
+  .header-inner{position:relative}
+  section{padding:2.6rem 0}
+  .grid-cards{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  .intro-grid,.award-grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .gal-item:nth-child(1),.gal-item:nth-child(2){grid-column:span 2}
+  .gal-item:nth-child(3),.gal-item:nth-child(4){grid-column:span 1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero{padding:3rem 0 3.2rem}
+  .cta{padding:2rem 1.2rem}
+}
+@media (max-width:480px){
+  .grid-cards{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  .gal-item{grid-column:span 1!important}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">六间房年度盛典</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">盛典概览</a></li>
+        <li><a href="#agenda">盛典日程</a></li>
+        <li><a href="#hosts">年度主播</a></li>
+        <li><a href="#gala">盛况回顾</a></li>
+        <li><a href="#awards">奖项解析</a></li>
+        <li><a href="#news">热点资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="siteSearch" placeholder="搜索主播或奖项…" aria-label="站内搜索">
+      <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">★ 2026 年度品牌活动 · 全程直播</span>
+        <h1>六间房年度盛典<span>星光之夜</span></h1>
+        <p class="lead">六间房年度盛典是平台为优秀主播与内容创作者打造的年度荣誉舞台。这里汇聚年度主播评选、现场盛况回顾、奖项发布与年度人物访谈，记录每一份真诚热爱背后的坚持与成长。</p>
+        <div class="hero-actions">
+          <a href="#hosts" class="btn btn-primary">查看年度主播</a>
+          <a href="#gala" class="btn btn-ghost">回顾盛典现场</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128</b>位入围主播</div>
+          <div><b>12</b>项年度荣誉</div>
+          <div><b>4.6万</b>条观众投票</div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=70" alt="六间房年度盛典颁奖舞台灯光与观众席现场" loading="eager">
+        <figcaption>六间房年度盛典主舞台现场，灯光与掌声交织成一年一度的荣耀时刻。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-inner">
+      <span>年度盛典提名名单已公示，<b>128位主播</b>入围最终评选</span>
+      <span>盛典主题曲《同路》正式上线，<b>直播间同步首播</b></span>
+      <span>年度主播评选观众投票通道持续开放至 12 月 20 日</span>
+      <span>公益专场筹得善款将用于乡村音乐教室建设</span>
+      <span>年度盛典提名名单已公示，<b>128位主播</b>入围最终评选</span>
+      <span>盛典主题曲《同路》正式上线，<b>直播间同步首播</b></span>
+      <span>年度主播评选观众投票通道持续开放至 12 月 20 日</span>
+      <span>公益专场筹得善款将用于乡村音乐教室建设</span>
+    </div>
+  </div>
+
+  <!-- 概览 -->
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>六间房年度盛典整体概览</h2>
+        <p>从年度主播评选到现场盛况回顾，六间房年度盛典始终以真实内容与长期陪伴为核心，呈现平台一年来最具代表性的主播与作品。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="intro-card">
+          <div class="intro-ico" aria-hidden="true">🏆</div>
+          <h3>年度主播评选机制</h3>
+          <p>六间房年度盛典的年度主播评选采用“数据表现＋专业评审＋观众投票”三重评分。直播时长、内容质量、社区贡献与互动活跃度共同构成基础分，评审团则从表达力、才艺、创新性与稳定性四个维度给出专业评分，最终与观众投票结果综合换算。</p>
+        </article>
+        <article class="intro-card">
+          <div class="intro-ico" aria-hidden="true">🎤</div>
+          <h3>舞台内容与呈现</h3>
+          <p>年度盛典现场以“真实、温度、陪伴”为基调，舞台设计强调人与光的互动。节目编排覆盖翻唱、原创、国风、舞蹈与访谈多个方向，让不同类型的主播都能找到合适的表达方式，也让观众看到直播之外更完整的舞台表现。</p>
+        </article>
+        <article class="intro-card">
+          <div class="intro-ico" aria-hidden="true">💜</div>
+          <h3>观众与社区参与</h3>
+          <p>观众是六间房年度盛典的重要组成部分。投票、弹幕祝福、盛典话题互动与现场云观礼共同构成盛典的参与链路。平台为活跃观众设置专属荣誉标识，让长期陪伴的每一次在线都留下可被记住的痕迹。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 日程 -->
+  <section id="agenda">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>六间房年度盛典核心日程</h2>
+        <p>本届六间房年度盛典共分为提名公示、投票冲刺、红毯入场、颁奖之夜与回顾发布五个阶段，全程在平台直播间同步呈现。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>12 月 1 日 · 提名公示</time>
+          <h3>年度主播提名名单公布</h3>
+          <p>年度盛典评委会公布 128 位入围主播完整名单及各项奖项归属方向，同步开放观众投票通道，页面实时展示各赛道票数变化与阶段性排名。</p>
+        </li>
+        <li>
+          <time>12 月 8 日 · 主题直播周</time>
+          <h3>入围主播主题直播周</h3>
+          <p>入围主播按内容类别分组开播，围绕年度主题带来限定歌单、连麦对唱与幕后故事分享，直播回放将统一收录进六间房年度盛典专题。</p>
+        </li>
+        <li>
+          <time>12 月 15 日 · 投票冲刺</time>
+          <h3>观众投票最后冲刺阶段</h3>
+          <p>投票进入最后阶段，平台每周公布阶段性榜单与赛道分析，帮助观众了解年度主播评选的真实进展，也为冲刺期的主播提供可参考的方向。</p>
+        </li>
+        <li>
+          <time>12 月 20 日 · 红毯入场</time>
+          <h3>盛典红毯与媒体采访</h3>
+          <p>入围主播身着主题造型依次走上盛典红毯，接受媒体访问并分享一年来最难忘的一场直播，现场影像将作为盛况回顾的组成部分同步发布。</p>
+        </li>
+        <li>
+          <time>12 月 21 日 · 颁奖之夜</time>
+          <h3>年度盛典颁奖礼与主题演出</h3>
+          <p>现场揭晓年度主播、年度新人、年度音乐人、年度公益人物等十二项荣誉，主题演出与获奖感言穿插进行，并设连线环节回应云端观众。</p>
+        </li>
+        <li>
+          <time>12 月 28 日 · 回顾发布</time>
+          <h3>年度盛典回顾专题上线</h3>
+          <p>完整舞台影像、幕后花絮与年度人物访谈将集中上线，同时发布年度内容报告，对年度主播评选数据与平台内容趋势进行梳理。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 年度主播 -->
+  <section id="hosts">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>年度主播入围阵容</h2>
+        <p>点击标签筛选不同赛道，为你支持的年度主播点赞或收藏，见证六间房年度盛典的每一份努力。</p>
+      </div>
+      <div class="filters" id="hostFilters" role="tablist" aria-label="主播赛道筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="music" role="tab" aria-selected="false">音乐现场</button>
+        <button class="chip" data-filter="voice" role="tab" aria-selected="false">声音陪伴</button>
+        <button class="chip" data-filter="dance" role="tab" aria-selected="false">舞蹈国风</button>
+        <button class="chip" data-filter="talk" role="tab" aria-selected="false">脱口秀场</button>
+      </div>
+      <div class="grid-cards" id="hostGrid">
+        <article class="host-card" data-cat="music">
+          <div class="thumb">
+            <span class="rank">提名 01</span>
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=600&q=70" alt="年度主播入围音乐现场赛道歌手林栖的舞台演出">
+          </div>
+          <div class="host-body">
+            <span class="tag">音乐现场</span>
+            <h3>林屿·微光歌者</h3>
+            <p>连续两年深耕深夜音乐直播间，以干净的吉他弹唱与原创作品积累稳定听众，六间房年度盛典年度音乐人热门候选。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-label="为林屿·微光歌者点赞">♥ 点赞 <span class="num">268</span></button>
+              <button class="mini-btn save-btn" aria-label="收藏林屿·微光歌者">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="host-card" data-cat="voice">
+          <div class="thumb">
+            <span class="rank">提名 02</span>
+            <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=600&q=70" alt="声音陪伴赛道主播温叙在麦克风前进行深夜电台直播">
+          </div>
+          <div class="host-body">
+            <span class="tag">声音陪伴</span>
+            <h3>温叙·深夜电台</h3>
+            <p>以沉稳的朗读与听众来信陪伴都市夜归人，擅长把琐碎日常讲成有温度的段落，是年度盛典声音类奖项的有力竞争者。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-label="为温叙·深夜电台点赞">♥ 点赞 <span class="num">312</span></button>
+              <button class="mini-btn save-btn" aria-label="收藏温叙·深夜电台">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="host-card" data-cat="dance">
+          <div class="thumb">
+            <span class="rank">提名 03</span>
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=600&q=70" alt="舞蹈国风赛道主播苏九歌身着汉服在舞台起舞">
+          </div>
+          <div class="host-body">
+            <span class="tag">舞蹈国风</span>
+            <h3>苏九歌·国风舞韵</h3>
+            <p>把古典身韵带进直播间，一整套国风编舞常配合原创配乐完成，六间房年度盛典舞台将呈现其全新影像作品。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-label="为苏九歌·国风舞韵点赞">♥ 点赞 <span class="num">241</span></button>
+              <button class="mini-btn save-btn" aria-label="收藏苏九歌·国风舞韵">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="host-card" data-cat="talk">
+          <div class="thumb">
+            <span class="rank">提名 04</span>
+            <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=600&q=70" alt="脱口秀场赛道主播阿柴在镜头前提炼生活段子">
+          </div>
+          <div class="host-body">
+            <span class="tag">脱口秀场</span>
+            <h3>阿柴·生活观察</h3>
+            <p>以生活观察式段子见长，直播节奏松弛有度。本届六间房年度盛典新增“年度表达力”奖项，其内容被评审重点提名。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-label="为阿柴·生活观察点赞">♥ 点赞 <span class="num">197</span></button>
+              <button class="mini-btn save-btn" aria-label="收藏阿柴·生活观察">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="host-card" data-cat="music">
+          <div class="thumb">
+            <span class="rank">提名 05</span>
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=600&q=70" alt="音乐现场赛道主播北岸乐队在排练室合奏原创曲目">
+          </div>
+          <div class="host-body">
+            <span class="tag">音乐现场</span>
+            <h3>北岸乐队·合声计划</h3>
+            <p>直播间里的多人合奏团队，擅长把经典曲目重新编配，年度盛典现场将带来三首联唱，并首次公开创作手稿。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-label="为北岸乐队·合声计划点赞">♥ 点赞 <span class="num">220</span></button>
+              <button class="mini-btn save-btn" aria-label="收藏北岸乐队·合声计划">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="host-card" data-cat="voice">
+          <div class="thumb">
+            <span class="rank">提名 06</span>
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=600&q=70" alt="声音陪伴赛道主播顾晚在录音设备前准备夜间直播">
+          </div>
+          <div class="host-body">
+            <span class="tag">声音陪伴</span>
+            <h3>顾晚·晚安频道</h3>
+            <p>用半小时的助眠朗读和一封回信结束每一天，长期参与平台公益阅读活动，是年度公益人物提名中的代表人物。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-label="为顾晚·晚安频道点赞">♥ 点赞 <span class="num">286</span></button>
+              <button class="mini-btn save-btn" aria-label="收藏顾晚·晚安频道">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="host-card" data-cat="dance">
+          <div class="thumb">
+            <span class="rank">提名 07</span>
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=70" alt="舞蹈国风赛道主播陈小满在镜面排练厅练习街舞">
+          </div>
+          <div class="host-body">
+            <span class="tag">舞蹈国风</span>
+            <h3>陈小满·街舞剪影</h3>
+            <p>小场地也能跳出大能量，擅长把城市空间拍成舞蹈短片。年度盛典舞台将呈现与乐队联袂的街舞国风跨界节目。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-label="为陈小满·街舞剪影点赞">♥ 点赞 <span class="num">174</span></button>
+              <button class="mini-btn save-btn" aria-label="收藏陈小满·街舞剪影">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="host-card" data-cat="talk">
+          <div class="thumb">
+            <span class="rank">提名 08</span>
+            <img src="https://images.unsplash.com/photo-1585699324551-f6c309eedeca?auto=format&fit=crop&w=600&q=70" alt="脱口秀场赛道主播白露在直播间与观众互动">
+          </div>
+          <div class="host-body">
+            <span class="tag">脱口秀场</span>
+            <h3>白露·城市漫谈</h3>
+            <p>走访城市角落并带回直播现场讲给观众，用声音与画面记录普通人。六间房年度盛典为其保留了年度新人奖入围席位。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" aria-label="为白露·城市漫谈点赞">♥ 点赞 <span class="num">205</span></button>
+              <button class="mini-btn save-btn" aria-label="收藏白露·城市漫谈">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;color:var(--muted);text-align:center;padding:1.5rem 0">未找到对应赛道的主播，试试其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 盛况回顾 -->
+  <section id="gala">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>六间房年度盛典盛况回顾</h2>
+        <p>从红毯到颁奖礼，从主题演出到幕后花絮，盛典现场的高光片段被完整留存，成为一年中最值得回看的共同记忆。</p>
+      </div>
+      <div class="gallery">
+        <figure class="gal-item">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=70" alt="六间房年度盛典颁奖礼现场灯光与舞台全景" loading="lazy">
+          <figcaption>颁奖礼主舞台：年度主播逐一登台领取荣誉</figcaption>
+        </figure>
+        <figure class="gal-item">
+          <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=900&q=70" alt="盛典红毯上主播与媒体互动采访的画面" loading="lazy">
+          <figcaption>红毯时刻：入围主播接受现场媒体访问</figcaption>
+        </figure>
+        <figure class="gal-item">
+          <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=600&q=70" alt="年度盛典后台准备区工作人员调试设备的场景" loading="lazy">
+          <figcaption>幕后准备</figcaption>
+        </figure>
+        <figure class="gal-item">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=700&q=70" alt="六间房年度盛典观众席挥舞荧光棒的现场氛围" loading="lazy">
+          <figcaption>观众席：云观礼与现场掌声同步</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 奖项 -->
+  <section id="awards">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>十二项年度荣誉深度解析</h2>
+        <p>六间房年度盛典的奖项设置既关注舞台表现，也重视长期陪伴与社区贡献，让不同类型的价值都被认真看见。</p>
+      </div>
+      <div class="award-grid">
+        <article class="award">
+          <span class="num">AWARD 01</span>
+          <h3>年度主播大奖</h3>
+          <p>综合全年直播表现、内容口碑与观众投票结果产生的最高荣誉，代表六间房年度盛典对一位主播全年工作的整体肯定。</p>
+        </article>
+        <article class="award">
+          <span class="num">AWARD 02</span>
+          <h3>年度新人主播</h3>
+          <p>面向入驻未满两年的主播，考察成长速度与内容稳定性，是六间房年度盛典中最具新鲜感与潜力的奖项方向。</p>
+        </article>
+        <article class="award">
+          <span class="num">AWARD 03</span>
+          <h3>年度音乐人</h3>
+          <p>奖励在原创音乐、翻唱编配与现场演唱方面表现突出的主播，评审团会结合录音质量与舞台完成度综合打分。</p>
+        </article>
+        <article class="award">
+          <span class="num">AWARD 04</span>
+          <h3>年度声音陪伴</h3>
+          <p>表彰在朗读、陪伴与深夜电台方向持续输出的主播，衡量指标包括听众留存、来信互动与内容深度。</p>
+        </article>
+        <article class="award">
+          <span class="num">AWARD 05</span>
+          <h3>年度舞蹈表现</h3>
+          <p>评选在街舞、国风舞与现代舞方向具备鲜明风格的主播，原创编舞和跨界合作是重要加分项。</p>
+        </article>
+        <article class="award">
+          <span class="num">AWARD 06</span>
+          <h3>年度公益人物</h3>
+          <p>奖励长期参与助学、助农与公益阅读的主播，六间房年度盛典将公益行动纳入年度荣誉体系，倡导看得见的善意。</p>
+        </article>
+        <article class="award">
+          <span class="num">AWARD 07</span>
+          <h3>年度表达力</h3>
+          <p>面向谈话、脱口秀与知识分享类主播，考察语言组织、观点表达与临场回应能力，是本届新增的评选方向。</p>
+        </article>
+        <article class="award">
+          <span class="num">AWARD 08</span>
+          <h3>年度视觉创意</h3>
+          <p>奖励在舞美、镜头语言与内容影像方面有突出表现的主播，鼓励用小成本做出有记忆点的画面。</p>
+        </article>
+        <article class="award">
+          <span class="num">AWARD 09</span>
+          <h3>年度团队合作</h3>
+          <p>肯定多人直播、连麦合演与公会协作中的默契表现，年度盛典现场将以联唱形式展示团队力量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热点资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>六间房年度盛典热点资讯</h2>
+        <p>持续更新盛典进程、年度主播评选动态与幕后故事，帮助观众掌握六间房年度盛典的每个关键节点。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1000&q=70" alt="年度盛典主题曲录制现场，主播们在录音棚合唱" loading="lazy">
+          <div class="pad">
+            <span class="tag" style="color:var(--brand);font-weight:700;font-size:.8rem">盛典焦点</span>
+            <h3>主题曲《同路》发布，128 位入围主播共同献声</h3>
+            <p>本届六间房年度盛典主题曲《同路》由入围主播共同参与录制，歌曲围绕“陪伴”与“同行”展开，记录了直播间里那些被反复提起的寻常夜晚。歌曲在盛典颁奖夜作为开场演出首次完整呈现，录音室版本同步上线平台。</p>
+            <p>制作团队表示，整首歌的摘录素材来自主播们的真实直播片段，包括听众来信、点歌留言与深夜的问候，希望让听众在旋律之外听到属于六间房年度盛典独有的质感。</p>
+            <button class="btn btn-primary" id="shareBtn" type="button">分享这条资讯</button>
+          </div>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <span class="dot" aria-hidden="true"></span>
+            <div>
+              <h4>年度主播评选投票进入冲刺，三条赛道竞争胶着</h4>
+              <time datetime="2026-12-03">2026-12-03</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <span class="dot" aria-hidden="true"></span>
+            <div>
+              <h4>盛典舞台搭建完成，灯光设计以“夜空星轨”为主题</h4>
+              <time datetime="2026-12-02">2026-12-02</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <span class="dot" aria-hidden="true"></span>
+            <div>
+              <h4>年度公益专场公布，筹款将用于建设乡村音乐教室</h4>
+              <time datetime="2026-12-01">2026-12-01</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <span class="dot" aria-hidden="true"></span>
+            <div>
+              <h4>国风舞蹈赛道新增跨界演出，主播与民乐团队联排</h4>
+              <time datetime="2026-11-30">2026-11-30</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <span class="dot" aria-hidden="true"></span>
+            <div>
+              <h4>年度盛典观众云观礼指南发布，含互动玩法说明</h4>
+              <time datetime="2026-11-28">2026-11-28</time>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <h2 style="padding-left:0">六间房年度盛典常见问题</h2>
+        <p>关于年度主播评选、观礼方式与奖项评选规则的高频疑问解答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">六间房年度盛典的年度主播评选如何计算分数？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>年度主播评选采用综合计分方式：全年直播数据与内容质量构成基础分，专业评审团对表达、才艺、创新与稳定性进行打分，观众投票按比例折算后计入总分。三个部分的权重每年会在专题页公示，保证评选过程清晰透明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">普通观众如何参与六间房年度盛典互动？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>观众可以通过专题页为入围主播点赞、收藏，并在投票通道关闭前完成投票。盛典当晚，直播间会开放弹幕祝福与实时连线环节，部分活跃观众还能获得专属荣誉标识与限量周边抽取机会。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">错过盛典直播还能看到完整内容吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。六间房年度盛典的完整舞台影像、红毯采访与幕后花絮会在颁奖礼结束后统一上线专题页，年度盛况回顾板块也会持续补充精彩片段，方便观众随时回看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新人主播有机会进入年度盛典吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>有。六间房年度盛典专设年度新人主播奖项，面向入驻时间较短但成长速度明显的主播开放提名。评委会关注其内容稳定性和观众反馈，因此新开播的主播同样可以通过持续输出获得入围机会。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">年度盛典的公益环节如何参与？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>公益专场期间，观众可通过平台指定入口参与捐赠，所有善款去向将在专题页公示，用于乡村音乐教室的乐器采购与课程支持。年度公益人物的评选也会参考主播长期参与公益活动的记录。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把你的故事送上年度盛典舞台</h2>
+        <p>无论是一场深夜歌单，还是一段真实的城市记录，六间房年度盛典都期待听到你的声音。现在报名参与下一年度主播提名，与更多创作者同行。</p>
+        <button class="btn btn-primary" id="joinBtn" type="button">立即报名参与</button>
+        <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>关于六间房年度盛典</h4>
+        <p>六间房年度盛典是平台面向优秀主播与创作者设立的年度荣誉活动，涵盖年度主播评选、现场盛况回顾与年度人物访谈。我们相信，持续、真实、有温度的直播内容值得被认真记录与肯定。</p>
+      </div>
+      <div>
+        <h4>盛典板块</h4>
+        <ul>
+          <li><a href="#overview">盛典概览</a></li>
+          <li><a href="#agenda">盛典日程</a></li>
+          <li><a href="#hosts">年度主播</a></li>
+          <li><a href="#gala">盛况回顾</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#awards">奖项解析</a></li>
+          <li><a href="#news">热点资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">报名参与</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <p>活动咨询：gala@liujianfang.example</p>
+        <p>媒体合作：press@liujianfang.example</p>
+        <p>工作时间：周一至周五 10:00–19:00</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 六间房年度盛典 版权所有</span>
+      <span>年度主播评选 · 盛典盛况回顾 · 六间房年度盛典</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function updateActive(){
+    var y = window.scrollY + 140, current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= y) current = sec;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        toTop.classList.toggle('show', window.scrollY > 420);
+        updateActive();
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 标签筛选 */
+  var filterBtns = document.querySelectorAll('#hostFilters .chip');
+  var hostCards = Array.prototype.slice.call(document.querySelectorAll('#hostGrid .host-card'));
+  var noResult = document.getElementById('noResult');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      var cat = btn.getAttribute('data-filter');
+      var visible = 0;
+      hostCards.forEach(function(card){
+        var show = (cat === 'all' || card.getAttribute('data-cat') === cat);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      noResult.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        toast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        toast('已为这位年度主播点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已收藏到你的年度盛典清单');
+      }
+    });
+  });
+
+  /* 搜索提示 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  var keywordPool = [];
+  hostCards.forEach(function(c){
+    var t = c.querySelector('h3').textContent.trim();
+    var tag = c.querySelector('.tag').textContent.trim();
+    keywordPool.push({name:t, cat:tag, card:c});
+  });
+  document.querySelectorAll('.award h3').forEach(function(h){
+    keywordPool.push({name:h.textContent.trim(), cat:'年度奖项', card:null});
+  });
+
+  function renderHint(q){
+    var kw = q.trim();
+    if(!kw){ searchHint.classList.remove('show'); searchHint.innerHTML=''; return; }
+    var matches = keywordPool.filter(function(item){
+      return item.name.indexOf(kw) !== -1 || item.cat.indexOf(kw) !== -1;
+    }).slice(0,5);
+    if(matches.length === 0){
+      searchHint.innerHTML = '关于“<strong>'+kw.replace(/[<>]/g,'')+'</strong>”暂无匹配，试试“音乐现场”“声音陪伴”“年度奖项”。';
+    } else {
+      searchHint.innerHTML = '为你找到 '+matches.length+' 条相关：<br>' + matches.map(function(m){
+        return '· <strong>'+m.name+'</strong>（'+m.cat+'）';
+      }).join('<br>');
+    }
+    searchHint.classList.add('show');
+  }
+  searchInput.addEventListener('input', function(){ renderHint(searchInput.value); });
+  searchInput.addEventListener('focus', function(){ if(searchInput.value) renderHint(searchInput.value); });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      var kw = searchInput.value.trim();
+      if(!kw) return;
+      var first = keywordPool.find(function(item){ return item.name.indexOf(kw) !== -1 || item.cat.indexOf(kw) !== -1; });
+      if(first && first.card){
+        document.getElementById('hosts').scrollIntoView({behavior:'smooth'});
+        first.card.style.boxShadow = '0 0 0 3px var(--accent)';
+        setTimeout(function(){ first.card.style.boxShadow=''; }, 1600);
+      } else {
+        document.getElementById('faq').scrollIntoView({behavior:'smooth'});
+      }
+      toast('正在为你定位相关内容');
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(!searchHint.contains(e.target) && e.target !== searchInput){
+      searchHint.classList.remove('show');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 分享 / 复制 / 报名 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    toast('已生成分享卡片，可转发给同行好友');
+  });
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      toast('请手动复制地址栏中的链接');
+    }
+  });
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    toast('报名通道已开启，请留意后续通知');
+  });
+
+  /* 图片加载失败兜底 */
+  document.querySelectorAll('img').forEach(function(img){
+    img.addEventListener('error', function(){
+      img.style.background = 'linear-gradient(135deg,#efeaff,#ffd9a8)';
+      img.style.objectFit = 'cover';
+      img.removeAttribute('src');
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "六间房年度盛典",
+  "url": "https://example.com/liujianfang-annual-gala",
+  "description": "六间房年度盛典官方专题，聚焦年度主播评选、盛典盛况回顾与年度荣誉发布。",
+  "foundingDate": "2016",
+  "sameAs": ["https://www.liujianfang.com"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "六间房年度盛典",
+  "url": "https://example.com/liujianfang-annual-gala",
+  "inLanguage": "zh-CN",
+  "description": "六间房年度盛典专题网站，提供年度主播评选、盛况回顾、奖项解析与热点资讯。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/liujianfang-annual-gala?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
