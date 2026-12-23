@@ -1,0 +1,1128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电影天堂小鹅通_在线直播观影知识课堂_高清影视资源学习平台</title>
+<meta name="description" content="电影天堂小鹅通汇聚高清影视资源解析、在线直播观影课堂与片库知识讲解，提供片单推荐、版权说明与观影教程，帮助影迷轻松找到值得看的好电影。">
+<meta name="keywords" content="电影天堂小鹅通,在线直播观影,高清影视资源,影视知识课堂,片单推荐">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="电影天堂小鹅通_在线直播观影知识课堂_高清影视资源学习平台">
+<meta property="og:description" content="电影天堂小鹅通汇聚高清影视资源解析、在线直播观影课堂与片库知识讲解，帮助影迷轻松找到值得看的好电影。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#1f5fa8;
+  --primary-dark:#14416f;
+  --primary-light:#e7f0fb;
+  --accent:#e2701b;
+  --accent-soft:#fdf0e3;
+  --ink:#1c2530;
+  --ink-soft:#4a5666;
+  --line:#dbe4ef;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(28,37,48,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:12px;top:12px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:40;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:clamp(1.05rem,2.6vw,1.4rem);
+  font-weight:800;letter-spacing:.5px;color:var(--primary-dark);
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo .dot{
+  width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:inline-block;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:2px}
+.nav-links{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-soft);font-weight:600;font-size:.94rem;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--primary-light);color:var(--primary-dark);text-decoration:none}
+.toggle{
+  display:none;background:var(--primary);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#eaf2fc 0%,#f7fbff 55%,#fdf3e8 100%);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.8rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--primary);color:#fff;
+  font-size:.78rem;letter-spacing:1.5px;padding:.24rem .8rem;border-radius:999px;font-weight:600;
+}
+h1{
+  font-size:clamp(1.7rem,4.4vw,2.75rem);
+  line-height:1.35;margin:.85rem 0 .8rem;color:var(--primary-dark);letter-spacing:.5px;
+}
+h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{color:var(--ink-soft);font-size:clamp(.98rem,1.6vw,1.08rem);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.3rem 0 .9rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border:1px solid transparent;border-radius:999px;padding:.68rem 1.5rem;
+  font-weight:700;font-size:.95rem;font-family:inherit;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 18px rgba(31,95,168,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--primary);background:var(--primary-light);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.4rem;list-style:none;padding:0}
+.hero-stats li{border-left:3px solid var(--accent);padding-left:.7rem}
+.hero-stats b{display:block;font-size:1.15rem;color:var(--primary-dark)}
+.hero-stats span{font-size:.8rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:var(--radius);box-shadow:var(--shadow);border:5px solid #fff;
+}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-8px;background:#fff;border-radius:12px;
+  padding:.55rem .9rem;box-shadow:var(--shadow);font-size:.8rem;color:var(--ink-soft);
+  display:flex;gap:.5rem;align-items:center;border:1px solid var(--line);
+}
+.hero-badge strong{color:var(--accent);font-size:1rem}
+
+/* Section base */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0}
+section.alt{background:#fff}
+.sec-head{max-width:62ch;margin-bottom:1.6rem}
+.sec-head h2{
+  font-size:clamp(1.3rem,2.8vw,1.85rem);color:var(--primary-dark);
+  margin:.35rem 0 .5rem;line-height:1.4;
+}
+.sec-head p{color:var(--ink-soft);margin:0}
+.kicker{font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--accent)}
+
+/* Grid cards */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d9ef}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--primary-light)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(20,65,111,.9);color:#fff;
+  font-size:.72rem;padding:.15rem .6rem;border-radius:999px;font-weight:600;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.5;color:var(--primary-dark)}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:#7b8798;margin-top:auto;padding-top:.6rem}
+.like-btn{
+  background:var(--primary-light);border:1px solid var(--line);color:var(--primary-dark);
+  border-radius:999px;padding:.22rem .7rem;font-size:.78rem;cursor:pointer;font-family:inherit;
+  transition:background .18s,color .18s,transform .15s;
+}
+.like-btn:hover{background:var(--primary);color:#fff}
+.like-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+.like-btn.pop{transform:scale(1.18)}
+
+/* Filter bar */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.38rem 1rem;font-size:.86rem;cursor:pointer;font-family:inherit;font-weight:600;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{
+  display:flex;gap:.5rem;margin-bottom:1.3rem;flex-wrap:wrap;
+}
+.search-box input{
+  flex:1 1 220px;padding:.6rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(31,95,168,.15)}
+.search-box button{
+  background:var(--primary-dark);color:#fff;border:0;border-radius:999px;
+  padding:.6rem 1.4rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--primary)}
+.empty-tip{display:none;color:var(--ink-soft);background:var(--accent-soft);border-radius:12px;padding:.9rem 1.1rem;font-size:.92rem}
+.empty-tip.show{display:block}
+
+/* Feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;display:flex;gap:1rem;transition:border-color .2s,box-shadow .2s;
+}
+.feature:hover{border-color:#c6d9ef;box-shadow:var(--shadow)}
+.feature .num{
+  flex:0 0 44px;height:44px;border-radius:12px;background:var(--primary-light);
+  color:var(--primary-dark);font-weight:800;display:grid;place-items:center;font-size:1rem;
+}
+.feature h3{margin:.1rem 0 .4rem;font-size:1.02rem;color:var(--primary-dark)}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* Article / knowledge */
+.knowledge{display:grid;grid-template-columns:1.35fr .65fr;gap:1.6rem;align-items:start}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,2.5vw,2rem);
+}
+.article h2{font-size:clamp(1.25rem,2.5vw,1.7rem);color:var(--primary-dark);margin:.2rem 0 .7rem}
+.article h3{font-size:1.05rem;color:var(--primary);margin:1.4rem 0 .5rem}
+.article p{margin:.6rem 0;color:var(--ink-soft);font-size:.96rem}
+.article ul{padding-left:1.2rem;color:var(--ink-soft);font-size:.94rem}
+.article li{margin:.35rem 0}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:.85rem 1.1rem;border-radius:0 12px 12px 0;margin:1.1rem 0;color:#7a4a1c;font-size:.94rem;
+}
+.side-box{
+  background:linear-gradient(160deg,var(--primary-dark),var(--primary));
+  color:#fff;border-radius:var(--radius);padding:1.4rem 1.3rem;
+}
+.side-box h3{margin:.1rem 0 .8rem;font-size:1.05rem}
+.side-box ul{list-style:none;padding:0;margin:0;font-size:.89rem}
+.side-box li{padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.25);display:flex;justify-content:space-between;gap:.6rem}
+.side-box li:last-child{border-bottom:0}
+.side-box li span{color:#cfe0f4}
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;margin-top:1.2rem;text-align:center;
+}
+.author-card img{width:76px;height:76px;border-radius:50%;margin:0 auto .6rem;object-fit:cover;border:3px solid var(--primary-light)}
+.author-card strong{display:block;color:var(--primary-dark)}
+.author-card span{font-size:.82rem;color:var(--ink-soft)}
+.mini-actions{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-top:.9rem}
+.mini-btn{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .85rem;font-size:.8rem;cursor:pointer;font-family:inherit;font-weight:600;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.mini-btn.on{background:var(--primary);border-color:var(--primary);color:#fff}
+.mini-btn.save.on{background:var(--accent);border-color:var(--accent)}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:st}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.15rem;position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:st;content:counter(st);
+  position:absolute;top:-14px;left:1.1rem;
+  width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.88rem;box-shadow:0 4px 10px rgba(226,112,27,.35);
+}
+.step h3{margin:.9rem 0 .4rem;font-size:1rem;color:var(--primary-dark)}
+.step p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-list{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.3rem;cursor:pointer;
+  font-family:inherit;font-size:.98rem;font-weight:700;color:var(--primary-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--primary-light)}
+.faq-q .mark{flex:0 0 auto;color:var(--accent);transition:transform .25s;font-size:1.1rem}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.3rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.05rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* Comments */
+.comment-area{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.comment header{display:flex;align-items:center;gap:.7rem;margin-bottom:.5rem}
+.comment header img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.comment header b{color:var(--primary-dark);font-size:.94rem}
+.comment header small{color:#8b97a8}
+.comment p{margin:0;font-size:.89rem;color:var(--ink-soft)}
+.comment-actions{display:flex;gap:.5rem;margin-top:.75rem;flex-wrap:wrap}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary) 60%,#2f7ec4);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:.2rem 0 .7rem;font-size:clamp(1.25rem,2.6vw,1.75rem);color:#fff}
+.cta p{color:#d6e6f7;margin:0;font-size:.95rem}
+.cta-form{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:1.1rem}
+.cta-form label{display:block;font-size:.82rem;color:#d6e6f7;margin-bottom:.35rem}
+.cta-form input{
+  width:100%;padding:.62rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.92);font-family:inherit;font-size:.92rem;color:var(--ink);
+}
+.cta-form button{
+  width:100%;margin-top:.7rem;background:var(--accent);color:#fff;border:0;border-radius:10px;
+  padding:.66rem;font-weight:700;cursor:pointer;font-family:inherit;font-size:.94rem;
+}
+.cta-form button:hover{background:#c85f10}
+
+/* Footer */
+footer.site{background:#11243d;color:#b8c8dc;padding:2.4rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:.1rem 0 .7rem}
+footer.site p{font-size:.85rem;margin:.5rem 0;color:#9fb3ca}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.85rem}
+footer.site li{margin:.38rem 0}
+footer.site a{color:#9fb3ca}
+footer.site a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8297af;
+}
+
+/* Toast, modal, backtotop */
+.toast{
+  position:fixed;left:50%;bottom:82px;transform:translate(-50%,20px);
+  background:#11243d;color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.86rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.28s ease;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(17,36,61,.62);display:none;place-items:center;padding:1.2rem;z-index:80;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.28);
+  position:relative;
+}
+.modal h3{margin:.1rem 0 .6rem;color:var(--primary-dark);font-size:1.1rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin:.5rem 0 1rem}
+.modal .close{
+  position:absolute;top:.7rem;right:.9rem;background:none;border:0;font-size:1.3rem;cursor:pointer;color:#8b97a8;
+}
+.modal-fields label{display:block;font-size:.82rem;color:var(--ink-soft);margin:.6rem 0 .3rem}
+.modal-fields input,.modal-fields textarea{
+  width:100%;padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.9rem;
+}
+.modal-actions{display:flex;gap:.6rem;margin-top:1rem;justify-content:flex-end}
+.totop{
+  position:fixed;right:16px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,95,168,.35);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{max-width:560px}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .knowledge{grid-template-columns:1fr}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .toggle{display:inline-block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.4rem .8rem .8rem;
+    display:none;box-shadow:0 12px 24px rgba(28,37,48,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{border-radius:10px;padding:.62rem .8rem}
+  .g3,.g4,.feature-grid,.comment-area{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .hero-badge{left:8px;bottom:-10px}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{padding:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo">
+      <span class="dot" aria-hidden="true"></span>
+      <span>电影天堂小鹅通<small>MOVIE WORLD · LIVE CLASS</small></span>
+    </div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="打开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">平台概览</a></li>
+        <li><a href="#library">精选片单</a></li>
+        <li><a href="#live">直播课堂</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">在线观影 · 知识讲解</span>
+      <h1 id="heroTitle">电影天堂小鹅通，让每一部<em>好电影</em>都能被看懂</h1>
+      <p class="lead">我们以电影天堂小鹅通的直播课堂形式，把高清影视资源的挑选、片段拆解与观影方法讲透。无论你是想快速找到值得看的好片，还是愿意花两个小时搞懂一部电影的叙事与镜头语言，这里都能给你一条清晰的路径。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#library">浏览精选片单</a>
+        <a class="btn btn-ghost" href="#live">查看直播课堂</a>
+      </div>
+      <ul class="hero-stats">
+        <li><b>320+</b><span>片库专题</span></li>
+        <li><b>58场</b><span>年度直播课</span></li>
+        <li><b>12万</b><span>累计观影笔记</span></li>
+      </ul>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" width="900" height="620" alt="电影院内亮起的银幕与观众席，对应电影天堂小鹅通的在线观影与直播课堂场景" loading="eager">
+      <div class="hero-badge"><strong>4.9</strong><span>学员满意度</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">ABOUT</span>
+      <h2>关于电影天堂小鹅通：一个把片库讲清楚的观影知识平台</h2>
+      <p>电影天堂小鹅通不是单纯的资源罗列页面，而是把「找片、看片、聊片」三件事串成一条完整路径。我们希望你在打开平台之后，几分钟内就能知道今晚该看什么，为什么值得看，以及怎样看得明白。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="thumb"><span class="tag">片库讲解</span>
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=80" width="600" height="375" alt="电影票与爆米花特写，展示电影天堂小鹅通片库讲解栏目的选片氛围" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>按主题整理的片单，而非无序堆砌</h3>
+          <p>每个片单都围绕一个明确主题展开，附上推荐理由、适合人群和观看顺序，减少你在海量信息中反复比较的时间。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><span class="tag">直播课堂</span>
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=80" width="600" height="375" alt="观众在影院座位上观看影片，呼应电影天堂小鹅通的在线直播观影课堂" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>直播拆解影片，把镜头语言讲成白话</h3>
+          <p>专业讲师用一小时带你看懂一部片的叙事结构、镜头调度与声音设计，课后配套图文笔记方便回看复习。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><span class="tag">观影社群</span>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80" width="600" height="375" alt="影视放映设备与胶片质感画面，体现电影天堂小鹅通观影社群的讨论氛围" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>看完之后的讨论，才是理解的开始</h3>
+          <p>评论区与社群话题聚焦人物动机、结局解读与配乐选择，鼓励有理有据的表达，避免无意义的口水争论。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="library">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">CURATED LIST</span>
+      <h2>精选片单：电影天堂小鹅通本季推荐</h2>
+      <p>下面的片单由编辑团队与授课讲师共同筛选。你可以用主题标签快速筛选，也可以直接搜索片名或导演名，结果会即时更新。</p>
+    </div>
+
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="输入片名、导演或主题关键词，例如：公路、悬疑、家庭" aria-label="搜索片单">
+      <button type="button" id="searchBtn">搜索片单</button>
+    </div>
+
+    <div class="filters" role="group" aria-label="片单主题筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="悬疑">悬疑</button>
+      <button class="chip" data-filter="家庭">家庭</button>
+      <button class="chip" data-filter="公路">公路</button>
+      <button class="chip" data-filter="动画">动画</button>
+      <button class="chip" data-filter="经典">经典</button>
+    </div>
+
+    <p class="empty-tip" id="emptyTip">没有找到匹配的片单，试试换个关键词，或点击「全部」查看完整推荐。</p>
+
+    <div class="grid g4" id="cardGrid">
+      <article class="card" data-cat="悬疑" data-key="雾港疑云 悬疑 推理 海港">
+        <div class="thumb"><span class="tag">悬疑</span>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80" width="600" height="375" alt="夜色中的港口灯光，对应悬疑片单《雾港疑云》的冷色调视觉风格" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>雾港疑云</h3>
+          <p>一部把线索藏在天气与录音里的推理片，适合喜欢边看边记笔记的观众。</p>
+          <div class="card-meta">
+            <span>悬疑 · 112分钟</span>
+            <button class="like-btn" type="button" data-count="128">♥ 128</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="家庭" data-key="夏末餐桌 家庭 亲情 日常">
+        <div class="thumb"><span class="tag">家庭</span>
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" width="600" height="375" alt="温暖的餐桌与家人聚餐场景，对应家庭题材片单《夏末餐桌》" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>夏末餐桌</h3>
+          <p>三代人围坐一桌，所有误会都在饭桌上慢慢化开，适合与家人一起看。</p>
+          <div class="card-meta">
+            <span>家庭 · 98分钟</span>
+            <button class="like-btn" type="button" data-count="203">♥ 203</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="公路" data-key="长途公路 公路 旅行 成长">
+        <div class="thumb"><span class="tag">公路</span>
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=600&q=80" width="600" height="375" alt="蜿蜒的公路穿过山野，对应公路题材片单《长途公路》" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>长途公路</h3>
+          <p>两个陌生人一路向南，用九十天完成一次不设终点的和解之旅。</p>
+          <div class="card-meta">
+            <span>公路 · 126分钟</span>
+            <button class="like-btn" type="button" data-count="156">♥ 156</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="动画" data-key="纸鸢与引擎 动画 手绘 童年">
+        <div class="thumb"><span class="tag">动画</span>
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=80" width="600" height="375" alt="色彩明快的电影画面，对应手绘动画片单《纸鸢与引擎》" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>纸鸢与引擎</h3>
+          <p>手绘质感的成长动画，把机械与风筝这一对矛盾意象处理得恰到好处。</p>
+          <div class="card-meta">
+            <span>动画 · 88分钟</span>
+            <button class="like-btn" type="button" data-count="241">♥ 241</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="经典" data-key="黑白站台 经典 修复 城市">
+        <div class="thumb"><span class="tag">经典</span>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=80" width="600" height="375" alt="影院内部放映厅，对应经典修复片单《黑白站台》" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>黑白站台</h3>
+          <p>修复版重现的都市群像，四组人物在同一座车站交错，余味很长。</p>
+          <div class="card-meta">
+            <span>经典 · 134分钟</span>
+            <button class="like-btn" type="button" data-count="187">♥ 187</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="悬疑" data-key="静默磁带 悬疑 心理 密室">
+        <div class="thumb"><span class="tag">悬疑</span>
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=80" width="600" height="375" alt="昏暗的放映空间，对应心理悬疑片单《静默磁带》" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>静默磁带</h3>
+          <p>卷宗、磁带与一位失忆的证人，全片几乎不靠配乐制造张力。</p>
+          <div class="card-meta">
+            <span>悬疑 · 104分钟</span>
+            <button class="like-btn" type="button" data-count="92">♥ 92</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="家庭" data-key="天台洗衣日 家庭 治愈 社区">
+        <div class="thumb"><span class="tag">家庭</span>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=80" width="600" height="375" alt="城市楼顶与晾晒衣物，对应治愈系家庭片单《天台洗衣日》" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>天台洗衣日</h3>
+          <p>一栋老楼里的十七户人家，用轻喜剧的方式讲述邻里之间的照应。</p>
+          <div class="card-meta">
+            <span>家庭 · 95分钟</span>
+            <button class="like-btn" type="button" data-count="174">♥ 174</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="公路" data-key="北纬三十度 公路 纪实 骑行">
+        <div class="thumb"><span class="tag">公路</span>
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=600&q=80" width="600" height="375" alt="山地公路远景，对应纪实公路片单《北纬三十度》" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>北纬三十度</h3>
+          <p>以骑行穿越记录片的形式，把沿途小镇的日常拍得克制而真诚。</p>
+          <div class="card-meta">
+            <span>公路 · 108分钟</span>
+            <button class="like-btn" type="button" data-count="119">♥ 119</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="live" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">LIVE CLASS</span>
+      <h2>电影天堂小鹅通直播课堂：四条清晰的学习主线</h2>
+      <p>课程按难度与兴趣划分，零基础也能跟上。每场直播结束后都会留下可回看的图文笔记，方便你把自己没听明白的地方补上。</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature">
+        <div class="num" aria-hidden="true">01</div>
+        <div>
+          <h3>选片入门课</h3>
+          <p>从片单阅读、时长预算到心情匹配，用四节课建立自己的选片标准，告别在推荐页反复滑动却不知看什么的困境。</p>
+        </div>
+      </article>
+      <article class="feature">
+        <div class="num" aria-hidden="true">02</div>
+        <div>
+          <h3>镜头语言拆解</h3>
+          <p>选取经典段落逐帧讲解景别、机位与运动，让你明白一个镜头为什么这样拍，而不只是知道它好看。</p>
+        </div>
+      </article>
+      <article class="feature">
+        <div class="num" aria-hidden="true">03</div>
+        <div>
+          <h3>配乐与声音设计</h3>
+          <p>音效不是背景板。直播中会用同一片段做静音对比，直观呈现配乐如何改变观众的情绪判断。</p>
+        </div>
+      </article>
+      <article class="feature">
+        <div class="num" aria-hidden="true">04</div>
+        <div>
+          <h3>观影笔记写作</h3>
+          <p>教你用三段式结构记录观后感：看到了什么、为什么这样设计、它和我的经验有什么关系。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="knowledge">
+      <article class="article">
+        <span class="kicker">GUIDE</span>
+        <h2>观影指南：在电影天堂小鹅通如何高效找到一部好片</h2>
+        <p>很多影迷的困扰并不是没有片源，而是面对大量推荐时缺乏判断。电影天堂小鹅通把选片过程拆成几个可以复用的步骤，你可以在任何一次观影前快速完成自检。</p>
+
+        <h3>先确定时间与状态，再决定题材</h3>
+        <p>如果你只有九十分钟且注意力有限，长片和慢节奏作品并不合适；相反，周末的完整下午更适合留给叙事层层铺开的影片。时间预算是选片的第一步，也是最容易被忽略的一步。</p>
+
+        <h3>用主题标签代替口碑评分</h3>
+        <p>评分只能反映平均偏好，无法说明一部片是否适合你。电影天堂小鹅通的片单标签会标注情绪基调、叙事强度与观看门槛，比如同样标为悬疑，有的偏重推理，有的偏重心理压迫，选择前先看标签再看简介，判断效率会明显提高。</p>
+
+        <div class="quote">我们建议每次只收藏一到两部待看片，避免形成「片单越攒越长、观影越来越少」的循环。</div>
+
+        <h3>看片时记录三个问题</h3>
+        <ul>
+          <li>主角在这部片里最想得到什么，又为此放弃了什么？</li>
+          <li>哪一个镜头或场景改变了故事的走向？</li>
+          <li>如果去掉配乐，这段画面的情绪还剩多少？</li>
+        </ul>
+        <p>把这三个问题的答案写在观影笔记里，回看时会发现，你记住的往往正是影片真正想表达的部分。直播课堂的课后作业也沿用这套思路，帮助学员建立稳定的输出习惯。</p>
+
+        <h3>看完之后，先描述再评价</h3>
+        <p>在评论区留下你的理解时，尽量先描述你看到的内容，再给出判断。这样做的好处是讨论有具体依据，也能避免被过于主观的结论带偏。平台的话题区鼓励这样的表达方式，长此以往，你会更容易分辨哪些观点值得认真对待。</p>
+
+        <h3>关于资源与版权的基本说明</h3>
+        <p>电影天堂小鹅通提供的是片单推荐、内容讲解与观看方法指导，不存储也不传播影音文件。我们提倡通过正规渠道观看影片，并在课程中标注涉及的发行信息，帮助影迷建立清晰的版权意识与正确的观影习惯。</p>
+      </article>
+
+      <aside>
+        <div class="side-box">
+          <h3>本周热门话题</h3>
+          <ul>
+            <li><span># 悬疑片的线索公平性</span><b>2.4k</b></li>
+            <li><span># 家庭片的餐桌叙事</span><b>1.8k</b></li>
+            <li><span># 公路片的风景调度</span><b>1.5k</b></li>
+            <li><span># 动画的手绘质感</span><b>1.1k</b></li>
+            <li><span># 经典修复版的观看顺序</span><b>860</b></li>
+          </ul>
+        </div>
+
+        <div class="author-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" width="200" height="200" alt="电影天堂小鹅通主讲编辑林远山的头像，负责片单筛选与直播课程策划" loading="lazy">
+          <strong>林远山</strong>
+          <span>片单主编 · 直播课策划</span>
+          <div class="mini-actions">
+            <button class="mini-btn" id="btnSave" type="button">☆ 收藏本页</button>
+            <button class="mini-btn" id="btnCopy" type="button">复制链接</button>
+            <button class="mini-btn" id="btnAuthor" type="button">作者信息</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">STEPS</span>
+      <h2>四步开启你的电影天堂小鹅通体验</h2>
+      <p>不需要复杂注册流程，先从一个片单或一场直播开始，找到适合自己的节奏。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>筛选片单</h3>
+        <p>用主题标签与搜索框定位今晚想看的方向，两分钟内缩小到三到五个候选。</p>
+      </article>
+      <article class="step">
+        <h3>阅读讲解</h3>
+        <p>先看简介与推荐理由，确认情绪基调与观看门槛是否合适，再决定是否加入待看。</p>
+      </article>
+      <article class="step">
+        <h3>预约直播</h3>
+        <p>在直播日历中选择感兴趣的拆解课，开播前会收到提醒，课后可回看图文笔记。</p>
+      </article>
+      <article class="step">
+        <h3>留下笔记</h3>
+        <p>用三段式结构写下你的理解，发布到评论区，和其他影迷交换具体而真诚的看法。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2>常见问题</h2>
+      <p>以下问题整理自观影社群与直播课堂的学员提问，点击即可展开查看。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">电影天堂小鹅通的片单是免费的么？<span class="mark" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>片单浏览、主题筛选与搜索功能全部免费开放。直播课堂分为公开场次与专题场次，公开场次可直接预约，专题场次会在活动页说明参与方式。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">平台提供影片在线播放服务吗？<span class="mark" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>不提供。电影天堂小鹅通聚焦内容讲解、片单推荐与观看方法指导，影片请通过正规渠道观看，我们会在讲解中标注相关发行信息。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">零基础能跟上直播课吗？<span class="mark" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>可以。入门课会先建立基础概念，讲解尽量少用术语，并用片段对比代替抽象描述。课后提供的图文笔记可作为复习材料反复查看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">怎么参与评论区的话题讨论？<span class="mark" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>在任意片单详情页或直播课后笔记下方都可以留下你的观点。建议先描述你看到的内容，再给出判断，具体而有依据的评论更容易获得回应。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">是否支持创作者投稿？<span class="mark" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>支持。点击页面底部的「加入我们」即可进入投稿入口，填写选题方向与内容概要后提交，编辑团队会在五个工作日内反馈。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">COMMENTS</span>
+      <h2>影迷怎么说</h2>
+      <p>来自观影社群的真实反馈，看看其他人如何使用电影天堂小鹅通的片单与课程。</p>
+    </div>
+    <div class="comment-area">
+      <article class="comment">
+        <header>
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" width="120" height="120" alt="影迷苏晚的头像，分享在电影天堂小鹅通的选片体验" loading="lazy">
+          <div><b>苏晚</b><br><small>加入 8 个月</small></div>
+        </header>
+        <p>以前选片全靠评分，现在先看标签再看简介，浪费在「看了一半不想看」上的时间少了很多。悬疑片单那期直播讲线索公平性，听完真的会重新想一遍结局。</p>
+        <div class="comment-actions">
+          <button class="like-btn" type="button" data-count="46">♥ 46</button>
+          <button class="mini-btn" type="button" data-action="report">举报</button>
+        </div>
+      </article>
+      <article class="comment">
+        <header>
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" width="120" height="120" alt="影迷陈迹的头像，评价电影天堂小鹅通的直播课堂笔记" loading="lazy">
+          <div><b>陈迹</b><br><small>加入 1 年</small></div>
+        </header>
+        <p>最喜欢课后笔记的部分，直播时没听明白的镜头调度，回看图文就懂了。公路片那几场把风景构图讲得很清楚，我周末真的按推荐顺序看了一遍。</p>
+        <div class="comment-actions">
+          <button class="like-btn" type="button" data-count="61">♥ 61</button>
+          <button class="mini-btn" type="button" data-action="report">举报</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <span class="kicker" style="color:#ffd7ae">JOIN US</span>
+        <h2>预约提醒，不错过每一场直播课</h2>
+        <p>留下你的邮箱，我们会在每次直播开始前两小时发送提醒，并附上本场讨论的片单与预习问题。我们不会向第三方提供你的信息。</p>
+      </div>
+      <form class="cta-form" id="joinForm" novalidate>
+        <label for="joinEmail">邮箱地址</label>
+        <input type="email" id="joinEmail" name="email" placeholder="name@example.com" autocomplete="email" required>
+        <button type="submit">预约直播提醒</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>电影天堂小鹅通</h4>
+        <p>一个专注影视内容讲解与观影方法分享的知识型平台。我们相信，看懂一部电影，比多看十部更有价值。</p>
+        <p>内容更新时间：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">平台概览</a></li>
+          <li><a href="#library">精选片单</a></li>
+          <li><a href="#live">直播课堂</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#library">悬疑片单推荐</a></li>
+          <li><a href="#library">家庭题材片单</a></li>
+          <li><a href="#library">公路旅行片单</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#join">预约直播提醒</a></li>
+          <li><a href="#" id="footerSubmit">创作者投稿入口</a></li>
+          <li><a href="#guide">观影笔记写作方法</a></li>
+          <li><a href="#library">本周热门话题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 电影天堂小鹅通 · 观影知识分享平台</span>
+      <span>我们倡导通过正规渠道观看影片，尊重创作者权益。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<button class="totop" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 2. 点赞数字变化 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var base = parseInt(btn.dataset.count, 10) || 0;
+    if(!btn.dataset.base) btn.dataset.base = base;
+    base = parseInt(btn.dataset.base, 10);
+    if(btn.classList.contains('active')){
+      btn.classList.remove('active','pop');
+      btn.textContent = '♥ ' + base;
+    }else{
+      btn.classList.add('active','pop');
+      btn.textContent = '♥ ' + (base + 1);
+      setTimeout(function(){ btn.classList.remove('pop'); }, 260);
+    }
+  });
+
+  /* 3. 片单筛选与搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var okCat = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var hay = (card.dataset.key || '') + ' ' + card.textContent;
+      var okKw = !kw || hay.toLowerCase().indexOf(kw) !== -1;
+      var ok = okCat && okKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 4. 收藏状态切换 */
+  var btnSave = document.getElementById('btnSave');
+  btnSave.addEventListener('click', function(){
+    var on = btnSave.classList.toggle('on');
+    btnSave.textContent = on ? '★ 已收藏' : '☆ 收藏本页';
+    toast(on ? '已收藏本页，稍后可在页面顶部重新进入' : '已取消收藏');
+  });
+
+  /* 5. 复制链接 Toast */
+  document.getElementById('btnCopy').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制到剪贴板'); },
+        function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      toast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 6. 作者信息弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalContent = document.getElementById('modalContent');
+  function openModal(html){
+    modalContent.innerHTML = html;
+    modalMask.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    modalMask.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('btnAuthor').addEventListener('click', function(){
+    openModal('<h3 id="modalTitle">作者信息</h3>' +
+      '<p><strong>林远山</strong>｜片单主编 · 直播课策划</p>' +
+      '<p>从事影视内容编辑九年，负责电影天堂小鹅通的片单筛选与直播课程设计。擅长用生活化的比喻解释镜头语言，主张「先描述，再评价」的观影写作方法。</p>' +
+      '<p>主讲课程：选片入门课、镜头语言拆解、观影笔记写作。</p>');
+  });
+
+  /* 7. 举报反馈弹窗 */
+  document.addEventListener('click', function(e){
+    var r = e.target.closest('[data-action="report"]');
+    if(!r) return;
+    openModal('<h3 id="modalTitle">举报该条评论</h3>' +
+      '<p>请选择举报原因，我们会尽快核实处理。</p>' +
+      '<div class="modal-fields"><label for="reportReason">举报原因</label>' +
+      '<input id="reportReason" type="text" placeholder="例如：广告推广、人身攻击、无关内容"></div>' +
+      '<div class="modal-actions"><button class="mini-btn" type="button" id="reportCancel">取消</button>' +
+      '<button class="mini-btn save on" type="button" id="reportSubmit">提交举报</button></div>');
+    document.getElementById('reportCancel').addEventListener('click', closeModal);
+    document.getElementById('reportSubmit').addEventListener('click', function(){
+      var v = document.getElementById('reportReason').value.trim();
+      if(!v){ toast('请先填写举报原因'); return; }
+      closeModal();
+      toast('举报已提交，感谢你的反馈');
+    });
+  });
+
+  /* 8. 投稿入口弹窗 */
+  function openSubmit(){
+    openModal('<h3 id="modalTitle">创作者投稿入口</h3>' +
+      '<p>欢迎分享你的片单整理、影评或观影方法。填写概要后提交，编辑团队会在五个工作日内反馈。</p>' +
+      '<div class="modal-fields">' +
+      '<label for="subTitle">选题名称</label><input id="subTitle" type="text" placeholder="例如：家庭题材中的餐桌叙事">' +
+      '<label for="subDesc">内容概要</label><textarea id="subDesc" rows="3" placeholder="简要说明你想讲清的观点与涉及影片"></textarea></div>' +
+      '<div class="modal-actions"><button class="mini-btn" type="button" id="subCancel">取消</button>' +
+      '<button class="mini-btn save on" type="button" id="subSend">提交投稿</button></div>');
+    document.getElementById('subCancel').addEventListener('click', closeModal);
+    document.getElementById('subSend').addEventListener('click', function(){
+      var t = document.getElementById('subTitle').value.trim();
+      if(!t){ toast('请填写选题名称'); return; }
+      closeModal();
+      toast('投稿已收到，我们会尽快与你联系');
+    });
+  }
+  document.getElementById('footerSubmit').addEventListener('click', function(e){
+    e.preventDefault();
+    openSubmit();
+  });
+
+  /* 9. FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('#faqList .faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var willOpen = !item.classList.contains('open');
+      faqItems.forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(willOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 10. 直播提醒表单 */
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('joinEmail');
+    var val = input.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    if(!re.test(val)){
+      toast('请输入有效的邮箱地址');
+      input.focus();
+      return;
+    }
+    input.value = '';
+    toast('预约成功，开播前两小时会发送提醒');
+  });
+
+  /* 11. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "电影天堂小鹅通",
+  "alternateName": "电影天堂小鹅通在线直播观影知识课堂",
+  "url": "https://www.example.com/",
+  "description": "电影天堂小鹅通汇聚高清影视资源解析、在线直播观影课堂与片库知识讲解，提供片单推荐、版权说明与观影教程。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "电影天堂小鹅通",
+    "url": "https://www.example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "电影天堂小鹅通的片单是免费的么？",
+      "acceptedAnswer": {"@type": "Answer", "text": "片单浏览、主题筛选与搜索功能全部免费开放。直播课堂分为公开场次与专题场次。"}
+    },
+    {
+      "@type": "Question",
+      "name": "平台提供影片在线播放服务吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "不提供。平台聚焦内容讲解、片单推荐与观看方法指导，影片请通过正规渠道观看。"}
+    },
+    {
+      "@type": "Question",
+      "name": "零基础能跟上直播课吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可以。入门课会先建立基础概念，讲解尽量少用术语，课后提供图文笔记可反复查看。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
